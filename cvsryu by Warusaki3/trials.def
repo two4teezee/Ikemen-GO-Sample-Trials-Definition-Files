@@ -6,7 +6,7 @@
 ; var(20): Groove (0 = C, 1 = A, 2 = P, 3 = S, 4 = N, 5 = K, 6 = EX)
 
 [TrialDef, Hadoken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Hadoken
 step.1.glyphs = _QCF^P
@@ -15,7 +15,7 @@ step.1.glyphs = _QCF^P
 step.1.projid = 1005
 
 [TrialDef, Shakunetsu Hadoken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Shakunetsu Hadoken
 step.1.glyphs = _HCF^P
@@ -24,21 +24,21 @@ step.1.isproj = true
 step.1.projid = 1305|1306
 
 [TrialDef, Tatsumaki Senpuu Kyaku]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Tatsumaki Senpuu Kyaku
 step.1.glyphs = _QCB^K
 step.1.stateno = 1200
 
 [TrialDef, Shoryuken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Shoryuken
 step.1.glyphs = _DSF^P
 step.1.stateno = 1100
 
 [TrialDef, Ashura Senku]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10
 
 step.1.text = Ashura Senku
@@ -47,7 +47,7 @@ step.1.stateno = 1401
 step.1.hitcount = 0
 
 [TrialDef, Shinkuu Hadoken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 0
 
 step.1.text = Shinkuu Hadoken
@@ -57,7 +57,7 @@ step.1.isproj = true
 step.1.projid = 3005|3006
 
 [TrialDef, Shinkuu Tatsumaki Senpuu Kyaku]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 0
 
 step.1.text = Shinkuu Tatsumaki Senpuu Kyaku
@@ -65,7 +65,7 @@ step.1.glyphs = _QCB_QCB^K
 step.1.stateno = 3200
 
 [TrialDef, Shinkuu Hadoken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10
 
 step.1.text = Shinkuu Hadoken
@@ -75,7 +75,7 @@ step.1.isproj = true
 step.1.projid = 3005|3006
 
 [TrialDef, Metsu Goshoryu]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10
 
 step.1.text = Metsu Goshoryu
@@ -83,7 +83,7 @@ step.1.glyphs = _QCF_QCF^P
 step.1.stateno = 3100
 
 [TrialDef, Denjin Hadoken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 0|2|4|6
 
 step.1.text = Denjin Hadoken
@@ -93,7 +93,7 @@ step.1.isproj = true
 step.1.projid = 3405
 
 [TrialDef, Shun Goku Satsu]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 0|2|4|6
 
 step.1.text = Shun Goku Satsu
@@ -102,7 +102,7 @@ step.1.stateno = 3301
 step.1.isthrow = true
 
 [TrialDef, Denjin Hadoken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 3|5
 playerlife = 100
 
@@ -113,7 +113,7 @@ step.1.isproj = true
 step.1.projid = 3405
 
 [TrialDef, Shun Goku Satsu]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 3|5
 playerlife = 100
 
@@ -123,7 +123,7 @@ step.1.stateno = 3301
 step.1.isthrow = true
 
 [TrialDef, Close Shin Shoryuken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 0, 20, 0|2|4|6
 
 step.1.text = Shin Shoryuken (Close)
@@ -132,7 +132,7 @@ step.1.stateno = 3500, 3501
 step.1.hitcount = 1, 3
 
 [TrialDef, Close Shin Shoryuken]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 0, 20, 3|5
 playerlife = 100
 
@@ -142,7 +142,7 @@ step.1.stateno = 3500, 3501
 step.1.hitcount = 1, 3
 
 [TrialDef, Evil Ryu Target Combo]
-difficulty = Intermediate
+chapter = Intermediate
 showforvarvalpairs = 12, 10
 
 step.1.text = Evil Ryu Target Combo
@@ -150,7 +150,7 @@ step.1.glyphs = ^MP_-^HP
 step.1.stateno = 211, 330
 
 [TrialDef, Crouching Links Into Hadoken]
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Crouching Light Kick
 step.1.glyphs = _D^LK
@@ -171,7 +171,7 @@ step.4.isproj = true
 step.4.projid = 1005
 
 [TrialDef, Crouching Light to Heavy Punch Link] 
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Crouching Light Punch
 step.1.glyphs = _D^LP
@@ -188,7 +188,7 @@ step.3.isproj = true
 step.3.projid = 1005
 
 [TrialDef, Cross-Up Combo into Shoryuken] 
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Jumping Medium Kick
 step.1.glyphs = _AIR^MK
@@ -204,7 +204,7 @@ step.3.stateno = 1100
 step.3.animno = 1120
 
 [TrialDef, 3x Crouching LK Confirm]
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 0
 
 step.1.text = Crouching Low Kick
@@ -224,7 +224,7 @@ step.4.glyphs = _QCB^HK
 step.4.stateno = 1200
 
 [TrialDef, 2x Crouching LK Confirm Tatsu Juggle]
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 10
 
 step.1.text = Crouching Low Kick
@@ -245,7 +245,7 @@ step.4.glyphs = _DSF_+^P
 step.4.stateno = 1100
 
 [TrialDef, Air Tatsu Combo]
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 10
 
 step.1.text = Air Tatsumaki Senpuu Kyaku
@@ -262,7 +262,7 @@ step.3.glyphs = _DSF^P
 step.3.stateno = 1100
 
 [TrialDef, Crouching Links Into Shinkuu Hadoken] 
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 0
 
 step.1.text = Crouching Light Kick
@@ -284,7 +284,7 @@ step.4.isproj = true
 step.4.projid = 3005|3006
 
 [TrialDef, Cross Up into Close Shin Shoryuken]
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 0, 20, 0|2|4|6
 
 step.1.text = Jumping Medium Kick
@@ -301,7 +301,7 @@ step.3.stateno = 3500, 3501
 step.3.hitcount = 1, 3
 
 [TrialDef, Cross Up into Close Shin Shoryuken]
-difficulty = Advanced
+chapter = Advanced
 showforvarvalpairs = 12, 0, 20, 3|5
 playerlife = 100
 
@@ -319,7 +319,7 @@ step.3.stateno = 3500, 3501
 step.3.hitcount = 1, 3
 
 [TrialDef, C-Groove Level 2 Shinkuu Hadoken Cancel] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 0
 
 step.1.text = Crouching Medium Kick
@@ -337,7 +337,7 @@ step.3.glyphs = _QCB^HK
 step.3.stateno = 1200
 
 [TrialDef, C-Groove Level 2 Metsu Goshoryu Cancel] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 0
 
 step.1.text = Jumping Heavy Punch
@@ -373,7 +373,7 @@ step.7.stateno = 3100
 step.7.animno = 3100
 
 [TrialDef, C-Groove Crouching Light Kick Bonanza] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 0
 dummypos = right-corner
 
@@ -488,7 +488,7 @@ step.5.animno = 3100
 ; step.18.isproj = true
 
 [TrialDef, A-Groove Normal Ryu Guard Custom]
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 1
 guardmode = auto
 ; textbox = Trials mode currently does not support this  Will be fixed soon.
@@ -572,7 +572,7 @@ step.15.projid = 3005|3006
 step.15.isguarded = true
 
 [TrialDef, P-Groove Super Cancel Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 2
 
 step.1.text = Jumping Medium Kick
@@ -594,7 +594,7 @@ step.4.isproj = true
 step.4.projid = 3005|3006
 
 [TrialDef, P-Groove Super Cancel Corner Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 2
 
 step.1.text = Jumping Heavy Punch
@@ -624,7 +624,7 @@ step.6.stateno = 3500, 3501
 step.6.hitcount = 1, 3
 
 [TrialDef, P-Groove Denjin Hadoken Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 2
 
 step.1.text = Jumping Heavy Punch
@@ -669,7 +669,7 @@ step.9.stateno = 1100
 step.9.animno = 1120
 
 [TrialDef, N-Groove Heavy Kick Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 4
 
 step.1.text = Short Hop Heavy Kick
@@ -687,7 +687,7 @@ step.3.isproj = true
 step.3.projid = 3005|3006
 
 [TrialDef, N-Groove Heavy Kick Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 4
 
 step.1.text = Jumping Heavy Kick
@@ -712,7 +712,7 @@ step.5.stateno = 3100
 step.5.animno = 3120
 
 [TrialDef, S-Groove Dodge Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 3
 
 step.1.text = Dodge
@@ -731,7 +731,7 @@ step.3.isproj = true
 step.3.projid = 1005
 
 [TrialDef, S-Groove Dodge Combo] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 3
 
 step.1.text = Dodge
@@ -756,7 +756,7 @@ step.4.animno = 1120
 
 
 [TrialDef, EX-Groove Medley] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 0, 20, 6
 
 step.1.text = Dodge
@@ -791,7 +791,7 @@ step.6.glyphs = _QCB_QCB^LK
 step.6.stateno = 3200
 
 [TrialDef, EX-Groove Medley] 
-difficulty = Expert
+chapter = Expert
 showforvarvalpairs = 12, 10, 20, 6
 
 step.1.text = Dodge

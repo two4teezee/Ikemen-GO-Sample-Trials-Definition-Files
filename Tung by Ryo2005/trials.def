@@ -3,14 +3,14 @@
 ; Compatible with Ikemen GO Dojo Module 2.0 and later
 
 [TrialDef, Kourin Satsu]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Kourin Satsu
 step.1.glyphs = _F_+^LP
 step.1.stateno = 300
 
 [TrialDef, Chain Combo 1]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Close Standing Light Kick
 step.1.glyphs = ^LK
@@ -23,7 +23,7 @@ step.3.glyphs = ^HP
 step.3.stateno = 315
 
 [TrialDef, Chain Combo 2]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Crouching Light Kick
 step.1.glyphs = _D^LK
@@ -36,7 +36,7 @@ step.3.glyphs = _D^HP
 step.3.stateno = 515
 
 [TrialDef, Chain Combo 3]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Close Standing Light Punch
 step.1.glyphs = ^LP
@@ -51,7 +51,7 @@ step.3.stateno = 315
 [TrialDef, Shou Ha]
 ; Tung's Projectile sctrls declare no ID. The documented projid = 0 form for ID-less projectiles
 ; does not register here, so these two steps stay on the stateno + isproj form, which does.
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Shou Ha
 step.1.glyphs = ~B_F_+^LP
@@ -59,7 +59,7 @@ step.1.stateno = 1000
 step.1.isproj = true
 
 [TrialDef, Dai Shou Ha]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Dai Shou Ha
 step.1.glyphs = ~B_F_+^HP
@@ -67,49 +67,49 @@ step.1.stateno = 1050
 step.1.isproj = true
 
 [TrialDef, Sen Shippo]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Sen Shippo
 step.1.glyphs = _QCB^P
 step.1.stateno = 1100|1150
 
 [TrialDef, Ressen Kyaku]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Ressen Kyaku
 step.1.glyphs = _DSF^K
 step.1.stateno = 1200|1250
 
 [TrialDef, Geki Hou]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Geki Hou
 step.1.glyphs = _QCF^Z
 step.1.stateno = 1300
 
 [TrialDef, Raimeikyaku]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Raimeikyaku
 step.1.glyphs = _AIR_QCB^HK
 step.1.stateno = 1400
 
 [TrialDef, Juujiken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Juujiken
 step.1.glyphs = _AIR_QCB^HP
 step.1.stateno = 1450
 
 [TrialDef, Senpuuken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Senpuuken
 step.1.glyphs = _AIR_QCF^P
 step.1.stateno = 1500|1550
 
 [TrialDef, Far Heavy Kick Opener]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Far Standing Heavy Kick
 step.1.glyphs = ^HK
@@ -120,7 +120,7 @@ step.2.glyphs = _D^LK^LK^HP
 step.2.stateno = 420, 510, 515
 
 [TrialDef, Running Heavy Kick Combo]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Running Heavy Kick
 step.1.glyphs = _XFF^HK
@@ -131,7 +131,7 @@ step.2.glyphs = _DSF^HK
 step.2.stateno = 1700
 
 [TrialDef, Far Light Punch Confirm Combo]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Far Standing Light Punch
 step.1.glyphs = ^LP
@@ -150,7 +150,7 @@ step.4.glyphs = _QCB^LP
 step.4.stateno = 1100
 
 [TrialDef, Juujiken Juggle Combo]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Jumping Heavy Punch
 step.1.glyphs = _AIR^HP
@@ -169,7 +169,7 @@ step.4.glyphs = _QCB^LP
 step.4.stateno = 1100
 
 [TrialDef, Senpuuken Anti-Air Combo]
-difficulty = Advanced
+chapter = Advanced
 dummymode = jump
 
 step.1.text = Jumping Heavy Punch
@@ -185,7 +185,7 @@ step.3.glyphs = _QCF^Z_HOLD^Z
 step.3.stateno = 1300, 1320, 1330
 
 [TrialDef, Far Heavy Kick Mid-Screen Rage Combo]
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Far Standing Heavy Kick
 step.1.glyphs = ^HK
@@ -212,7 +212,7 @@ step.6.glyphs = _QCB^P
 step.6.stateno = 1100|1150
 
 [TrialDef, Meterless 3/4 Screen Sen Shippo Corner Punish Combo]
-difficulty = Advanced
+chapter = Advanced
 dummypos = right-corner
 playerpos = far
 
@@ -229,7 +229,7 @@ step.3.glyphs = _DSF^HK
 step.3.stateno = 1250
 
 [TrialDef, Sen Shippo Corner Punish Combo]
-difficulty = Advanced
+chapter = Advanced
 dummypos = right-corner
 playerpos = medium
 
@@ -250,7 +250,7 @@ step.4.glyphs = _F_HCF^HP
 step.4.stateno = 2200
 
 [TrialDef, TOD Corner Combo]
-difficulty = Expert
+chapter = Expert
 dummypos = right-corner
 playerpos = close
 

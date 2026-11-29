@@ -3,7 +3,7 @@
 ; Compatible with Ikemen GO Dojo Module 2.0 and later
 
 [TrialDef, Gohadoken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Gohadoken
 step.1.glyphs = _QCF^P
@@ -11,21 +11,21 @@ step.1.stateno = 1007
 step.1.ishelper = true
 
 [TrialDef, Tatsumaki Gorasen]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Tatsumaki Gorasen
 step.1.glyphs = _QCB^K
 step.1.stateno = 1210
 
 [TrialDef, Senkugoshosha]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Senkugoshosha
 step.1.glyphs = _DSF^P
 step.1.stateno = 1400
 
 [TrialDef, Hyakki Gosai]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Hyakkishu > Hyakki Gosai
 step.1.glyphs = _DSF^K_-^2K
@@ -33,7 +33,7 @@ step.1.stateno = 1520
 step.1.isthrow = true
 
 [TrialDef, Kongoshin (Low)]
-difficulty = Beginner
+chapter = Beginner
 dummybuttonjam = b
 dummymode = crouch
 
@@ -42,21 +42,21 @@ step.1.glyphs = _DSB^LP
 step.1.stateno = 1610
 
 [TrialDef, Forbidden Shoryuken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Forbidden Shoryuken
 step.1.glyphs = _QCF_QCF^P
 step.1.stateno = 3000
 
 [TrialDef, Shinku Tatsumaki Senpukyaku]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Shinku Tatsumaki Senpukyaku
 step.1.glyphs = _QCB_QCB^K
 step.1.stateno = 3100
 
 [TrialDef, Close Shin Shoryuken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Close Shin Shoryuken
 step.1.glyphs = _QCF_QCF^2K
@@ -64,7 +64,7 @@ step.1.stateno = 3200, 3210
 step.1.hitcount = 1, 3
 
 [TrialDef, Denjin Hadoken]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Denjin Hadoken (Full Charge)
 step.1.glyphs = _QCB_QCB^2P
@@ -72,7 +72,7 @@ step.1.stateno = 3307
 step.1.ishelper = true
 
 [TrialDef, Medium to Light Punch Chain]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Standing Medium Punch
 step.1.glyphs = ^MP
@@ -83,7 +83,7 @@ step.2.glyphs = _D^LP
 step.2.stateno = 400
 
 [TrialDef, Medium Punch Link]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Standing Medium Punch
 step.1.glyphs = ^MP
@@ -94,7 +94,7 @@ step.2.glyphs = _D^MP
 step.2.stateno = 410
 
 [TrialDef, Hard Punch to Super Cancel]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Close Standing Hard Punch
 step.1.glyphs = ^HP
@@ -110,7 +110,7 @@ step.3.glyphs = _QCB_QCB^K
 step.3.stateno = 3100
 
 [TrialDef, Dive Kick Combo]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Tenmakujinkyaku
 step.1.glyphs = _AIR_D^MK
@@ -125,7 +125,7 @@ step.3.glyphs = _QCB^K
 step.3.stateno = 1210
 
 [TrialDef, Hyakkishu Combo]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Hyakkishu > Hyakki Gojin
 step.1.glyphs = _DSF^K_-^K
@@ -140,7 +140,7 @@ step.3.glyphs = _DSF^P
 step.3.stateno = 1400
 
 [TrialDef, Amaoroshi to Close Shin Shoryuken]
-difficulty = Intermediate
+chapter = Intermediate
 dummypos = close
 
 step.1.text = Amaoroshi
@@ -155,7 +155,7 @@ step.2.stateno = 3200, 3210
 step.2.hitcount = 1, 3
 
 [TrialDef, Amaoroshi to Super Cancel Combo]
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Amaoroshi
 step.1.glyphs = _B/_F^2K
@@ -178,7 +178,7 @@ step.4.glyphs = _QCB_QCB^K
 step.4.stateno = 3100
 
 [TrialDef, EX Senkugoshosha to Tatsumaki Gorasen]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Crouching Hard Punch
 step.1.glyphs = _D^HP
@@ -196,7 +196,7 @@ step.3.animno = 1212
 step.3.hitcount = 5
 
 [TrialDef, Kongoshin Super Cancel]
-difficulty = Intermediate
+chapter = Intermediate
 dummybuttonjam = y
 
 step.1.text = Kongoshin (Mid)
@@ -208,7 +208,7 @@ step.2.glyphs = _QCF_QCF^P
 step.2.stateno = 3000
 
 [TrialDef, Gohadoken Anti-Air Combo]
-difficulty = Advanced
+chapter = Advanced
 dummymode = jump
 
 step.1.text = Charged Hard Gohadoken
@@ -226,7 +226,7 @@ step.3.glyphs = _QCF_QCF^P
 step.3.stateno = 3000
 
 [TrialDef, EX Specials Corner Combo]
-difficulty = Advanced
+chapter = Advanced
 dummypos = right-corner
 
 step.1.text = Jumping Hard Punch
@@ -257,7 +257,7 @@ step.6.glyphs = _QCB^2K
 step.6.stateno = 1240
 
 [TrialDef, Charged Gohadoken Combo]
-difficulty = Advanced
+chapter = Advanced
 dummypos = right-corner
 
 step.1.text = Charged Light Gohadoken
@@ -285,7 +285,7 @@ step.5.glyphs = _QCF_QCF^2P
 step.5.stateno = 3050
 
 [TrialDef, Shin Shoryuken Corner Combo]
-difficulty = Advanced
+chapter = Advanced
 dummypos = right-corner
 
 step.1.text = Jumping Hard Kick
@@ -315,7 +315,7 @@ step.6.stateno = 3200, 3210
 step.6.hitcount = 1, 3
 
 [TrialDef, Custom Combo]
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Custom Combo Activation
 step.1.glyphs = ^HP_+^HK
@@ -344,7 +344,7 @@ step.6.glyphs = _QCB^K
 step.6.stateno = 1210
 
 [TrialDef, Gohadoken Corner Combo]
-difficulty = Expert
+chapter = Expert
 dummypos = right-corner
 
 step.1.text = Jumping Hard Kick

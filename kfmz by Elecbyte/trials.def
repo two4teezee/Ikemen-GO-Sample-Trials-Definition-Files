@@ -4,7 +4,7 @@
 
 [TrialDef, KFM's First Trial]			;Mandatory - [TrialDef] is required, the trial title after the comma is optional.
 
-difficulty = Beginner				;Optional - Beginner, Intermediate, Advanced or Expert (case-insensitive). Files the trial behind that filter in Trial Select. Trials with no difficulty are collected under "Other".
+chapter = Beginner				;Optional - Beginner, Intermediate, Advanced or Expert (case-insensitive). Files the trial behind that filter in Trial Select. Trials with no chapter are collected under "Other".
 dummymode = stand					;Optional - stand (default), crouch, jump, wjump.
 guardmode = none					;Optional - none (default), auto.
 dummybuttonjam = none				;Optional - none (default), a, b, c, x, y, z, start, d, w.
@@ -32,7 +32,7 @@ step.1.stateno = 1010				;Mandatory - (integers; comma-separated for condensed s
 ;---------------------------------------------
 
 [TrialDef, Kung Fu Throw]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Kung Fu Throw
 step.1.glyphs = [_B/_F]_+^Y
@@ -44,7 +44,7 @@ step.1.isthrow = true
 [TrialDef, Kung Fu Taunt]
 ; Trial text supports language-suffixed keys. The mode falls back to the .en key
 ; (or the unsuffixed key) when the selected language cannot be matched.
-difficulty = Beginner
+chapter = Beginner
 
 textbox.en = This is an English textbox!
 textbox.es = Este es un cuadro de texto en espanol.
@@ -58,7 +58,7 @@ step.1.hitcount = 0
 ;---------------------------------------------
 
 [TrialDef, Standing Punch Chain]
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Standing Light Punch
 step.1.glyphs = ^X
@@ -77,7 +77,7 @@ step.2.stateno = 210
 ; Condensed steps can be very practical for multi-state moves where the trial step should only clear if all of the states are met, without having to create multiple trial steps.
 ; The parameters that accept comma separated values are: stateno, animno, projid, hitcount, isthrow, iscounterhit, ishelper, isproj.
 ; If one parameter on the trial step is defined using comma separated values, all parameters on that trial step must be defined similarly.
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Standing Light to Strong Punch Chain
 step.1.glyphs = ^X_-^Y
@@ -88,7 +88,7 @@ step.1.hitcount = 1, 1
 
 [TrialDef, KFM Kung Fu Palm]
 ; In this trial, we use the "or" operand, specified by using the | character, to let the user specify multiple different stateno or animno for which the trialstep or microstep is valid.
-difficulty = Beginner
+chapter = Beginner
 
 step.1.text = Kung Fu Palm
 step.1.glyphs = _QDF^P
@@ -98,7 +98,7 @@ step.1.stateno = 1000|1010
 
 [TrialDef, Kung Fu Juggle Combo]
 ; In this trial, the position for the dummy on the stage is set. The player can reset positioning by hitting d + w.
-difficulty = Intermediate
+chapter = Intermediate
 dummypos = right-corner
 
 step.1.text = Kung Fu Knee and Extra Kick
@@ -116,7 +116,7 @@ step.3.stateno = 1000
 ;---------------------------------------------
 
 [TrialDef, Kung Fu Fist Four Piece]
-difficulty = Intermediate
+chapter = Intermediate
 
 step.1.text = Jumping Strong Punch
 step.1.glyphs = _AIR^Y
@@ -137,7 +137,7 @@ step.4.stateno = 1010
 ;---------------------------------------------
 
 [TrialDef, Kung Fu Super Cancel]
-difficulty = Advanced
+chapter = Advanced
 
 step.1.text = Jumping Strong Kick
 step.1.glyphs = _AIR^B
