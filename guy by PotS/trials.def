@@ -5,6 +5,7 @@
 [TrialDef, Kubi Kudaki]
 chapter = Beginner
 dummymode = crouch
+demoscript = 34:F, 18:F+y, 1:F, 1:_
 
 step.1.text = Kubi Kudaki
 step.1.glyphs = _F^MP
@@ -13,6 +14,7 @@ step.1.hitcount = 2
 
 [TrialDef, Hiji Otoshi]
 chapter = Beginner
+demoscript = 1:U, 7:U+F, 1:U, 3:_, 9:D, 9:D+y, 4:y, 1:_
 
 step.1.text = Hiji Otoshi
 step.1.glyphs = _AIR_D^MP
@@ -20,6 +22,7 @@ step.1.stateno = 615
 
 [TrialDef, Kamaitachi]
 chapter = Beginner
+demoscript = 18:F, 5:_, 3:D+F, 17:D+F+c, 1:F+c, 1:_
 
 step.1.text = Kamaitachi
 step.1.glyphs = _DF^HK
@@ -28,6 +31,7 @@ step.1.hitcount = 2
 
 [TrialDef, Target Combo 1]
 chapter = Beginner
+demoscript = 23:F, 11:_, 7:y, 1:_, 11:z, 1:_
 
 step.1.text = Target Combo 1
 step.1.glyphs = ^MP^HP
@@ -35,6 +39,7 @@ step.1.stateno = 210|211, 225
 
 [TrialDef, Target Combo 2]
 chapter = Beginner
+demoscript = 40:F, 8:_, 6:b, 5:_, 8:b, 3:_, 9:b, 1:_
 
 step.1.text = Target Combo 2
 step.1.glyphs = ^MK^MK^MK
@@ -42,6 +47,7 @@ step.1.stateno = 241, 245, 246
 
 [TrialDef, Bushin Gokusa Ken 1]
 chapter = Beginner
+demoscript = 36:F, 14:_, 7:x, 6:_, 10:y, 3:_, 9:z, 5:_, 9:c, 2:_, 5:c, 1:_
 
 step.1.text = Bushin Gokusa Ken 1
 step.1.glyphs = ^LP^MP^HP^HK
@@ -49,6 +55,7 @@ step.1.stateno = 200|201, 290, 291, 292
 
 [TrialDef, Bushin Gokusa Ken 2]
 chapter = Beginner
+demoscript = 31:F, 15:_, 8:x, 3:_, 8:y, 6:_, 7:z, 1:D+z, 6:D, 8:D+z, 2:D, 1:_
 
 step.1.text = Bushin Gokusa Ken 2
 step.1.glyphs = ^LP^MP^HP_D^HP
@@ -57,6 +64,7 @@ step.1.isthrow = false, false, false, true
 
 [TrialDef, Houzantou]
 chapter = Beginner
+demoscript = 5:D, 1:D+B, 4:B, 4:B+z, 11:z, 1:_
 
 step.1.text = Houzantou
 step.1.glyphs = _QCB^P
@@ -64,20 +72,23 @@ step.1.stateno = 1000
 
 [TrialDef, Bushin Senpuu Kyaku]
 chapter = Beginner
+demoscript = 28:F, 17:_, 7:D, 1:D+B, 3:B, 7:B+c, 1:c, 1:_
 
 step.1.text = Bushin Senpuu Kyaku
 step.1.glyphs = _QCB^K
 step.1.stateno = 1200
 
 [TrialDef, Izuna no Hiji Otoshi]
-chapter = Intermediate
+chapter = Beginner
+demoscript = 5:D, 2:D+F, 3:F, 3:F+x, 6:x, 28:_, 6:x, 1:_
 
 step.1.text = Izuna no Hiji Otoshi
 step.1.glyphs = _QCF^P_FAR^P
 step.1.stateno = 1305
 
 [TrialDef, Bushin Izuna Otoshi]
-chapter = Intermediate
+chapter = Beginner
+demoscript = 36:B, 1:D+B, 3:D, 2:D+F, 3:F, 13:F+z, 17:F, 34:F+z, 2:z, 1:_
 
 step.1.text = Bushin Izuna Otoshi
 step.1.glyphs = _QCF^P_CLOSE^P
@@ -85,44 +96,53 @@ step.1.stateno = 1321
 step.1.isthrow = true
 
 [TrialDef, Hayagake > Kage Sukui]
-chapter = Intermediate
+chapter = Beginner
+dummypos = far
+demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
 
 step.1.text = Hayagake > Kage Sukui
 step.1.glyphs = _QCF^K_.^LK
 step.1.stateno = 1110
 
 [TrialDef, Hayagake > Seichuukari]
-chapter = Intermediate
+chapter = Beginner
+dummypos = far
+demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
 
 step.1.text = Hayagake > Seichuukari
 step.1.glyphs = _QCF^K_.^MK
 step.1.stateno = 1120
 
 [TrialDef, Hayagake > Kubikari]
-chapter = Intermediate
+chapter = Beginner
+dummypos = far
 dummymode = crouch
+demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
 
 step.1.text = Hayagake > Kubikari
 step.1.glyphs = _QCF^K_.^HK
 step.1.stateno = 1115
 
 [TrialDef, Bushin Gourai Kyaku]
-chapter = Intermediate
+chapter = Beginner
+demoscript = 19:F, 8:_, 3:D, 3:D+F, 5:F, 1:_, 6:D, 2:D+F, 3:F, 4:F+c, 5:c, 1:_
 
 step.1.text = Bushin Gourai Kyaku
 step.1.glyphs = _QCF_QCF^K
 step.1.stateno = 3000
 
 [TrialDef, Bushin Hassou Ken]
-chapter = Intermediate
+chapter = Beginner
+demoscript = 20:F, 6:_, 7:D, 2:D+F, 6:F, 2:_, 3:D, 3:D+F, 2:F, 3:F+x, 6:x, 1:_
 
 step.1.text = Bushin Hassou Ken
 step.1.glyphs = _QCF_QCF^P
 step.1.stateno = 3050
 
 [TrialDef, Kaiten Izuna Otoshi]
-chapter = Intermediate
+chapter = Beginner
 dummymode = jump
+demoscript = 1:F, 9:U+F, 1:U, 1:_, 6:D, 1:D+B, 8:B, 1:D+B, 7:D, 1:D+B, 7:B, 1:B+x, 17:x, 1:_
 
 step.1.text = Kaiten Izuna Otoshi
 step.1.glyphs = _AIR_QCB_QCB^P
@@ -130,15 +150,17 @@ step.1.stateno = 3210
 step.1.isthrow = true
 
 [TrialDef, Tessinhou]
-chapter = Intermediate
+chapter = Beginner
+demoscript = 5:D, 3:D+F, 3:F, 4:_, 4:D, 2:D+F, 1:F, 2:F+b+c, 11:b+c, 2:b, 34:_, 8:c, 1:_
 
 step.1.text = Tessinhou
 step.1.glyphs = _QCF_QCF^2K_.^K
 step.1.stateno = 3110
 
 [TrialDef, Bushin Musou Renge]
-chapter = Intermediate
+chapter = Beginner
 guardmode = auto
+demoscript = 31:F, 14:_, 7:D, 1:D+B, 6:B, 4:D, 2:D+B, 2:B, 4:B+y+z, 6:y+z, 1:z, 1:_
 
 step.1.text = Bushin Musou Renge
 step.1.glyphs = _QCB_QCB^2P
@@ -146,7 +168,8 @@ step.1.stateno = 4010
 step.1.isthrow = true
 
 [TrialDef, Three Hit Combo]
-chapter = Advanced
+chapter = Intermediate
+demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
 
 step.1.text = Jumping Hard Punch
 step.1.glyphs = _AIR^HP
@@ -163,6 +186,9 @@ step.3.animno = 1001
 
 [TrialDef, Normal Izuna Drop Combo]
 chapter = Advanced
+dummypos = right-corner
+playerpos = far
+demoscript = 6:D, 1:D+F, 3:F, 10:F+z, 20:F, 11:F+z, 2:z, 29:_, 7:D, 4:D+F, 3:F, 2:_, 5:D, 2:D+F, 3:F, 3:F+z, 4:z, 1:_
 
 step.1.text = Bushin Izuna Otoshi
 step.1.glyphs = _QCF^P_CLOSE^P
@@ -175,6 +201,7 @@ step.2.stateno = 3050
 
 [TrialDef, Hiji Otoshi Combo]
 chapter = Advanced
+demoscript = 8:U+F, 1:U, 4:_, 10:D, 11:D+y, 18:_, 7:x, 7:_, 9:x, 5:_, 1:D, 7:D+y, 5:D, 8:D+z, 3:D, 7:D+z, 3:D, 2:D+z, 7:z, 21:_, 4:D, 1:D+F, 2:D+B, 2:B, 3:B+b+c, 5:b+c, 1:b, 1:_
 
 step.1.text = Hiji Otoshi
 step.1.glyphs = _AIR_D^MP
@@ -195,6 +222,9 @@ step.4.stateno = 1210
 
 [TrialDef, Double Wheel Kick Combo]
 chapter = Advanced
+dummypos = right-corner
+playerpos = close
+demoscript = 10:U, 21:_, 15:c, 12:_, 1:D, 8:D+F, 6:D+F+c, 1:F+c, 1:c, 23:_, 6:D, 1:D+F, 7:F, 1:_, 5:D, 2:D+F, 3:F, 7:z, 1:_
 
 step.1.text = Neutral Jump Hard Kick
 step.1.glyphs = _AIR^HK
@@ -212,6 +242,7 @@ step.3.stateno = 3050
 
 [TrialDef, Airborne Super Cancel Combo]
 chapter = Advanced
+demoscript = 16:B, 23:_, 2:F, 8:U+F, 26:_, 6:c, 20:_, 7:y, 5:_, 7:z, 1:D+z, 3:D, 1:D+F, 3:F, 2:F+b, 3:b, 1:D+b, 2:D+F, 2:F, 1:F+b, 4:b, 3:_, 7:b, 24:_, 5:D, 2:D+B, 4:B, 3:B+c, 4:c, 12:_, 5:D, 1:D+B, 7:B, 6:D, 1:D+B, 1:D+B+z, 5:B+z, 1:D+B+z, 7:D, 3:B+z, 3:B, 1:_, 7:z, 1:_
 
 step.1.text = Jumping Hard Kick
 step.1.glyphs = _AIR^HK
@@ -239,6 +270,7 @@ step.5.isthrow = true
 chapter = Expert
 dummypos = close
 playerpos = left-corner
+demoscript = 40:F, 11:_, 31:B, 5:_, 11:c+z, 2:c, 24:_, 1:D, 7:D+c, 1:D+B, 4:B, 5:B+x, 2:D+x, 1:D+F+x, 4:D+F, 5:F, 3:b, 1:B+b, 1:D+B+b, 1:D+b, 4:D+F, 1:F, 2:F+b, 2:b, 1:B+b, 1:D+B+b, 1:D, 3:D+F, 1:D+F+b, 3:F+b, 1:b, 3:_, 7:b, 32:_, 4:D, 3:D+z, 1:D+B+z, 3:B+z, 2:B, 1:D, 5:D+z, 1:D+B+z, 4:B, 2:B+z, 2:z, 4:D+F+z, 6:D+F, 5:F, 1:F+b, 3:b, 1:D+b, 1:D+F+b, 2:D+F, 2:F, 3:F+b, 2:b, 1:D, 3:D+F, 1:F, 2:F+b, 4:b, 2:_, 7:b, 27:_, 6:D, 2:D+B, 1:B, 5:B+c, 3:c, 8:_, 7:D, 1:D+B, 7:B, 1:D+B+z, 4:D+z, 2:D, 1:D+B, 2:B, 3:B+z, 1:D+B+z, 1:D+z, 4:D, 1:D+z, 1:D+B+z, 4:B+z, 1:_
 
 step.1.text = Custom Combo Activation
 step.1.glyphs = ^HP_+^HK
