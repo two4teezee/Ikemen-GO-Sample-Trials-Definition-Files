@@ -4,6 +4,7 @@
 
 [TrialDef, Kourin Satsu]
 chapter = Beginner
+demoscript = 17:F, 12:F+x, 1:_
 
 step.1.text = Kourin Satsu
 step.1.glyphs = _F_+^LP
@@ -11,6 +12,7 @@ step.1.stateno = 300
 
 [TrialDef, Chain Combo 1]
 chapter = Beginner
+demoscript = 34:F, 13:_, 5:a, 4:_, 6:a, 8:_, 6:y, 1:_
 
 step.1.text = Close Standing Light Kick
 step.1.glyphs = ^LK
@@ -24,6 +26,7 @@ step.3.stateno = 315
 
 [TrialDef, Chain Combo 2]
 chapter = Beginner
+demoscript = 31:F, 1:D+F, 8:D, 7:D+a, 6:D, 7:D+a, 11:D, 11:D+y, 2:D, 1:_
 
 step.1.text = Crouching Light Kick
 step.1.glyphs = _D^LK
@@ -37,6 +40,7 @@ step.3.stateno = 515
 
 [TrialDef, Chain Combo 3]
 chapter = Beginner
+demoscript = 40:F, 15:_, 4:x, 4:_, 6:a, 5:_, 6:y, 5:_, 4:y, 1:_
 
 step.1.text = Close Standing Light Punch
 step.1.glyphs = ^LP
@@ -52,6 +56,7 @@ step.3.stateno = 315
 ; Tung's Projectile sctrls declare no ID. The documented projid = 0 form for ID-less projectiles
 ; does not register here, so these two steps stay on the stateno + isproj form, which does.
 chapter = Beginner
+demoscript = 1:B, 47:D+B, 1:D, 1:F, 8:F+x, 2:x, 1:_
 
 step.1.text = Shou Ha
 step.1.glyphs = ~B_F_+^LP
@@ -60,6 +65,7 @@ step.1.isproj = true
 
 [TrialDef, Dai Shou Ha]
 chapter = Beginner
+demoscript = 1:B, 47:D+B, 1:D, 1:F, 8:F+y, 2:y, 1:_
 
 step.1.text = Dai Shou Ha
 step.1.glyphs = ~B_F_+^HP
@@ -68,6 +74,7 @@ step.1.isproj = true
 
 [TrialDef, Sen Shippo]
 chapter = Beginner
+demoscript = 4:D, 2:D+B, 2:B, 2:B+x, 5:x, 1:_
 
 step.1.text = Sen Shippo
 step.1.glyphs = _QCB^P
@@ -75,6 +82,7 @@ step.1.stateno = 1100|1150
 
 [TrialDef, Ressen Kyaku]
 chapter = Beginner
+demoscript = 23:F, 1:_, 5:F, 4:D, 2:D+F, 2:F, 5:F+b, 2:b, 1:_
 
 step.1.text = Ressen Kyaku
 step.1.glyphs = _DSF^K
@@ -82,6 +90,7 @@ step.1.stateno = 1200|1250
 
 [TrialDef, Geki Hou]
 chapter = Beginner
+demoscript = 34:F, 8:_, 4:D, 2:D+F, 3:F, 3:F+z, 9:z, 1:_
 
 step.1.text = Geki Hou
 step.1.glyphs = _QCF^Z
@@ -89,6 +98,7 @@ step.1.stateno = 1300
 
 [TrialDef, Raimeikyaku]
 chapter = Beginner
+demoscript = 1:U, 8:U+F, 1:U, 2:_, 7:D, 2:D+B, 3:B, 4:B+b, 5:b, 1:_
 
 step.1.text = Raimeikyaku
 step.1.glyphs = _AIR_QCB^HK
@@ -96,6 +106,7 @@ step.1.stateno = 1400
 
 [TrialDef, Juujiken]
 chapter = Beginner
+demoscript = 1:U, 8:U+F, 1:U, 2:_, 7:D, 2:D+B, 3:B, 4:B+y, 5:y, 1:_
 
 step.1.text = Juujiken
 step.1.glyphs = _AIR_QCB^HP
@@ -103,6 +114,7 @@ step.1.stateno = 1450
 
 [TrialDef, Senpuuken]
 chapter = Beginner
+demoscript = 8:U+F, 1:F, 3:_, 9:D, 1:D+F, 4:F, 2:F+y, 6:y, 1:_
 
 step.1.text = Senpuuken
 step.1.glyphs = _AIR_QCF^P
@@ -110,6 +122,7 @@ step.1.stateno = 1500|1550
 
 [TrialDef, Far Heavy Kick Opener]
 chapter = Intermediate
+demoscript = 20:F, 1:_, 8:b, 22:_, 16:D, 7:D+a, 4:D, 7:D+a, 12:D, 10:D+y, 4:D, 1:_
 
 step.1.text = Far Standing Heavy Kick
 step.1.glyphs = ^HK
@@ -121,6 +134,7 @@ step.2.stateno = 420, 510, 515
 
 [TrialDef, Running Heavy Kick Combo]
 chapter = Intermediate
+demoscript = 4:F, 4:_, 16:F, 6:F+b, 2:D+b, 2:D, 2:D+F, 4:F, 2:F+b, 2:D+b, 1:D+F+b, 3:D+F, 3:F, 2:F+b, 5:b, 4:D, 3:D+F, 1:_
 
 step.1.text = Running Heavy Kick
 step.1.glyphs = _XFF^HK
@@ -132,6 +146,7 @@ step.2.stateno = 1700
 
 [TrialDef, Far Light Punch Confirm Combo]
 chapter = Intermediate
+demoscript = 26:F, 25:_, 3:x, 4:D+x, 2:D, 4:D+a, 6:D, 1:D+a, 3:D+F+a, 2:D+a, 3:D, 5:D+a, 2:D, 5:_, 6:F, 7:F+x, 1:x, 6:_, 4:D, 2:D+B, 4:B, 4:B+x, 2:x, 1:_
 
 step.1.text = Far Standing Light Punch
 step.1.glyphs = ^LP
@@ -151,6 +166,7 @@ step.4.stateno = 1100
 
 [TrialDef, Juujiken Juggle Combo]
 chapter = Intermediate
+demoscript = 10:U+F, 1:F, 18:_, 4:y, 4:D+y, 2:D+B, 3:B, 2:B+y, 6:y, 22:_, 6:F, 9:F+x, 4:F, 8:F+x, 1:D+F+x, 7:D, 3:D+B, 2:B, 1:B+x, 6:x, 1:_
 
 step.1.text = Jumping Heavy Punch
 step.1.glyphs = _AIR^HP
@@ -171,6 +187,8 @@ step.4.stateno = 1100
 [TrialDef, Senpuuken Anti-Air Combo]
 chapter = Advanced
 dummymode = jump
+dummypos = right-corner
+demoscript = 1:F, 11:U+F, 1:F, 8:_, 6:y, 4:D+y, 3:D, 2:D+F, 5:F, 3:x, 1:_, 2:D, 4:D+F, 3:F+x, 1:x, 26:_, 8:D, 3:D+F, 2:F, 6:F+z, 71:z, 1:_
 
 step.1.text = Jumping Heavy Punch
 step.1.glyphs = _AIR^HP
@@ -186,6 +204,7 @@ step.3.stateno = 1300, 1320, 1330
 
 [TrialDef, Far Heavy Kick Mid-Screen Rage Combo]
 chapter = Advanced
+demoscript = 28:F, 30:_, 11:b, 33:_, 7:x, 2:a+x, 7:a, 7:_, 6:y, 4:D+F+y, 7:D+F, 8:D+F+y, 4:D+F, 1:F, 9:_, 7:b+y, 1:y, 77:_, 8:x, 7:_, 9:y, 5:_, 11:b, 6:_, 7:a, 6:_, 12:y, 22:_, 12:D, 2:D+B, 5:B, 6:B+x, 2:x, 1:_
 
 step.1.text = Far Standing Heavy Kick
 step.1.glyphs = ^HK
@@ -215,6 +234,7 @@ step.6.stateno = 1100|1150
 chapter = Advanced
 dummypos = right-corner
 playerpos = far
+demoscript = 16:F, 2:D+F, 4:D, 6:D+B, 6:B+y, 5:y, 44:_, 3:F, 2:D+F, 4:D, 2:D+F, 1:F, 5:F+a, 1:F, 74:_, 3:F, 2:D+F, 2:D, 2:D+F, 2:F, 1:F+b, 4:b, 1:_
 
 step.1.text = Heavy Sen Shippo
 step.1.glyphs = _QCB^HP
@@ -232,6 +252,7 @@ step.3.stateno = 1250
 chapter = Advanced
 dummypos = right-corner
 playerpos = medium
+demoscript = 6:B, 23:_, 5:D, 1:D+B, 3:B, 2:B+x, 8:x, 45:_, 8:y, 2:_, 7:F, 11:F+x, 2:U+F, 2:U, 3:U+B, 2:B, 2:D+B, 1:D, 2:D+F, 1:F, 2:F+y, 3:U+F+y, 1:F+y, 1:y, 2:D+y, 1:D+F+y, 3:D+F, 1:F, 20:F+y, 1:_
 
 step.1.text = Light Sen Shippo
 step.1.glyphs = _QCB^LP
@@ -253,6 +274,7 @@ step.4.stateno = 2200
 chapter = Expert
 dummypos = right-corner
 playerpos = close
+demoscript = 10:U+F, 21:_, 6:b, 2:D+b, 1:D, 2:D+B, 2:B, 3:B+b, 3:b, 33:_, 4:D, 4:D+x, 3:x, 3:_, 5:a, 5:_, 4:a, 3:_, 6:a, 14:_, 11:y, 8:_, 6:F, 7:F+x, 2:x, 11:_, 6:b+y, 2:y, 77:_, 8:x, 4:_, 9:y, 7:_, 9:b, 5:_, 8:a, 4:_, 11:y, 33:_, 3:F, 1:D+F, 4:D, 3:D+F, 6:b, 112:_, 10:y, 1:F+y, 2:F, 2:D+F, 2:D, 4:D+F, 2:D+F+b, 3:F+b, 1:D+F+b, 3:D+F, 1:F, 6:b, 84:_, 5:D, 1:D+F, 7:F, 1:D, 3:D+B, 2:D+F, 2:F, 1:F+y, 6:y, 1:_
 
 step.1.text = Jumping Heavy Kick
 step.1.glyphs = _AIR^HK
