@@ -98,7 +98,7 @@ step.1.isthrow = true
 [TrialDef, Hayagake > Kage Sukui]
 chapter = Beginner
 dummypos = far
-demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
+demoscript = 4:D, 3:D+F, 4:F, 8:c, 7:_, 8:a, 1:_
 
 step.1.text = Hayagake > Kage Sukui
 step.1.glyphs = _QCF^K_.^LK
@@ -107,7 +107,7 @@ step.1.stateno = 1110
 [TrialDef, Hayagake > Seichuukari]
 chapter = Beginner
 dummypos = far
-demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
+demoscript = 4:D, 3:D+F, 4:F, 8:c, 7:_, 8:b, 1:_
 
 step.1.text = Hayagake > Seichuukari
 step.1.glyphs = _QCF^K_.^MK
@@ -117,7 +117,7 @@ step.1.stateno = 1120
 chapter = Beginner
 dummypos = far
 dummymode = crouch
-demoscript = 29:B, 11:_, 4:F, 12:U+F, 1:U, 21:_, 12:z, 13:_, 3:z, 3:D+z, 1:D+B+z, 1:D+B, 6:B, 7:y, 1:_
+demoscript = 4:D, 3:D+F, 4:F, 8:c, 7:_, 8:c, 1:_
 
 step.1.text = Hayagake > Kubikari
 step.1.glyphs = _QCF^K_.^HK
