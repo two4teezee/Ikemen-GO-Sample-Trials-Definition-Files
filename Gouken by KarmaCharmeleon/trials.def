@@ -4,6 +4,7 @@
 
 [TrialDef, Gohadoken]
 chapter = Beginner
+demoscript = 5:D, 2:D+F, 2:F, 5:x, 1:_
 
 step.1.text = Gohadoken
 step.1.glyphs = _QCF^P
@@ -12,6 +13,7 @@ step.1.ishelper = true
 
 [TrialDef, Tatsumaki Gorasen]
 chapter = Beginner
+demoscript = 6:F, 5:_, 7:F, 1:D+F, 7:D, 2:D+B+c, 5:B, 7:B+c, 1:_
 
 step.1.text = Tatsumaki Gorasen
 step.1.glyphs = _QCB^K
@@ -19,6 +21,7 @@ step.1.stateno = 1210
 
 [TrialDef, Senkugoshosha]
 chapter = Beginner
+demoscript = 2:F, 6:D, 2:D+F, 2:F, 5:z, 1:_
 
 step.1.text = Senkugoshosha
 step.1.glyphs = _DSF^P
@@ -26,6 +29,7 @@ step.1.stateno = 1400
 
 [TrialDef, Hyakki Gosai]
 chapter = Beginner
+demoscript = 1:F, 1:D+F, 7:D, 2:D+F, 1:D+F+b, 1:F+b, 6:b, 19:_, 3:F, 2:F+b+c, 1:_
 
 step.1.text = Hyakkishu > Hyakki Gosai
 step.1.glyphs = _DSF^K_-^2K
@@ -36,6 +40,7 @@ step.1.isthrow = true
 chapter = Beginner
 dummybuttonjam = b
 dummymode = crouch
+demoscript = 5:F, 4:_, 7:F, 2:_, 3:B, 4:D+B, 1:D, 4:D+B, 1:B, 4:B+x, 1:x, 1:_
 
 step.1.text = Kongoshin (Low)
 step.1.glyphs = _DSB^LP
@@ -43,6 +48,7 @@ step.1.stateno = 1610
 
 [TrialDef, Forbidden Shoryuken]
 chapter = Beginner
+demoscript = 7:F, 6:_, 7:F, 7:_, 5:D, 2:D+F, 6:F, 3:_, 2:D, 4:D+F, 3:F, 4:F+x, 4:x, 1:_
 
 step.1.text = Forbidden Shoryuken
 step.1.glyphs = _QCF_QCF^P
@@ -50,6 +56,7 @@ step.1.stateno = 3000
 
 [TrialDef, Shinku Tatsumaki Senpukyaku]
 chapter = Beginner
+demoscript = 5:F, 5:_, 12:F, 3:D+F, 5:D, 1:D+B, 5:B, 1:D+B, 8:D, 1:D+B, 5:B, 4:B+a, 31:a, 1:_
 
 step.1.text = Shinku Tatsumaki Senpukyaku
 step.1.glyphs = _QCB_QCB^K
@@ -57,6 +64,7 @@ step.1.stateno = 3100
 
 [TrialDef, Close Shin Shoryuken]
 chapter = Beginner
+demoscript = 5:F, 4:_, 10:F, 9:_, 6:D, 3:D+F, 5:F, 2:_, 3:D, 3:D+F, 1:F, 1:F+a+b, 31:a+b, 1:_
 
 step.1.text = Close Shin Shoryuken
 step.1.glyphs = _QCF_QCF^2K
@@ -65,6 +73,7 @@ step.1.hitcount = 1, 3
 
 [TrialDef, Denjin Hadoken]
 chapter = Beginner
+demoscript = 5:D, 2:D+B, 5:B, 6:D, 1:D+B, 2:B, 1:B+x+y, 145:x+y, 1:_
 
 step.1.text = Denjin Hadoken (Full Charge)
 step.1.glyphs = _QCB_QCB^2P
@@ -73,6 +82,7 @@ step.1.ishelper = true
 
 [TrialDef, Medium to Light Punch Chain]
 chapter = Beginner
+demoscript = 5:F, 5:_, 14:F, 20:_, 9:y, 11:_, 4:D, 4:D+x, 1:_
 
 step.1.text = Standing Medium Punch
 step.1.glyphs = ^MP
@@ -84,6 +94,7 @@ step.2.stateno = 400
 
 [TrialDef, Medium Punch Link]
 chapter = Intermediate
+demoscript = 5:F, 6:_, 22:F, 20:_, 9:y, 13:_, 4:D, 4:D+y, 1:_
 
 step.1.text = Standing Medium Punch
 step.1.glyphs = ^MP
@@ -95,6 +106,7 @@ step.2.stateno = 410
 
 [TrialDef, Hard Punch to Super Cancel]
 chapter = Intermediate
+demoscript = 7:F, 5:_, 20:F, 9:_, 1:F, 2:D+F, 9:F, 16:_, 2:z, 5:F+z, 3:z, 3:D, 3:D+F, 1:D+F+z, 4:F+z, 3:D+z, 2:D, 3:D+B, 3:B, 2:D+B+c, 5:D+c, 1:D, 1:D+B, 2:B, 1:B+c, 2:D+B+c, 2:D+c, 2:D, 1:D+B, 1:B, 5:B+c, 1:D+c, 1:D, 1:_, 7:c, 1:_
 
 step.1.text = Close Standing Hard Punch
 step.1.glyphs = ^HP
@@ -111,6 +123,7 @@ step.3.stateno = 3100
 
 [TrialDef, Dive Kick Combo]
 chapter = Intermediate
+demoscript = 11:B, 15:_, 9:U+F, 1:U, 6:_, 6:D, 7:D+b, 2:b, 18:_, 3:D, 5:D+y, 3:D+B+y, 1:D+B, 4:B, 2:B+c, 5:c, 1:_
 
 step.1.text = Tenmakujinkyaku
 step.1.glyphs = _AIR_D^MK
@@ -126,6 +139,7 @@ step.3.stateno = 1210
 
 [TrialDef, Hyakkishu Combo]
 chapter = Intermediate
+demoscript = 1:F, 1:D+F, 5:D, 3:D+F, 1:F, 1:F+c, 8:c, 21:_, 9:c, 20:_, 2:F+z, 1:D+F+z, 4:D+z, 3:D+F, 2:F, 1:_, 5:z, 1:_
 
 step.1.text = Hyakkishu > Hyakki Gojin
 step.1.glyphs = _DSF^K_-^K
@@ -142,6 +156,7 @@ step.3.stateno = 1400
 [TrialDef, Amaoroshi to Close Shin Shoryuken]
 chapter = Intermediate
 dummypos = close
+demoscript = 3:B, 12:B+b+c, 3:b+c, 1:c, 55:_, 2:B, 6:F, 7:D, 2:D+F, 4:F, 1:D+F, 4:D, 2:D+F, 6:F+b+c, 4:b+c, 1:_
 
 step.1.text = Amaoroshi
 step.1.glyphs = _B/_F^2K
@@ -156,6 +171,8 @@ step.2.hitcount = 1, 3
 
 [TrialDef, Amaoroshi to Super Cancel Combo]
 chapter = Advanced
+dummypos = close
+demoscript = 3:B, 6:B+b+c, 3:b+c, 55:_, 9:U+B, 7:U+F, 1:U, 2:_, 8:y, 29:_, 6:D, 1:D+B, 3:B, 4:B+c, 1:c, 2:D+c, 1:D+B+c, 2:D+B, 2:B, 2:B+c, 3:c, 1:D+c, 1:D+B+c, 3:D+B, 1:B, 2:B+c, 2:c, 1:D+c, 2:D+B+c, 2:D+B, 2:B, 1:B+c, 1:D+B+c, 3:D+c, 1:D+B+c, 1:D+B, 4:B, 1:D+B+c, 6:c, 1:_
 
 step.1.text = Amaoroshi
 step.1.glyphs = _B/_F^2K
@@ -179,6 +196,7 @@ step.4.stateno = 3100
 
 [TrialDef, EX Senkugoshosha to Tatsumaki Gorasen]
 chapter = Intermediate
+demoscript = 4:F, 5:_, 20:F, 18:_, 5:D, 2:D+z, 2:D+F+z, 3:F+z, 2:F, 1:_, 3:D, 4:D+F+c+y+z, 1:D+c+y+z, 3:c+y+z, 67:_, 5:D, 2:D+B, 2:B, 4:B+c, 3:c, 1:_
 
 step.1.text = Crouching Hard Punch
 step.1.glyphs = _D^HP
@@ -198,6 +216,7 @@ step.3.hitcount = 5
 [TrialDef, Kongoshin Super Cancel]
 chapter = Intermediate
 dummybuttonjam = y
+demoscript = 1:U, 18:U+F, 12:_, 9:b, 40:_, 6:B, 2:D+B, 3:D, 3:D+B, 1:B, 1:B+y, 7:y, 6:_, 5:D, 3:D+F, 4:F, 3:_, 2:D, 2:D+F, 4:F, 1:F+x, 3:x, 1:D+x, 1:D+F+x, 4:F, 6:x, 1:_
 
 step.1.text = Kongoshin (Mid)
 step.1.glyphs = _DSB^MP
@@ -210,6 +229,8 @@ step.2.stateno = 3000
 [TrialDef, Gohadoken Anti-Air Combo]
 chapter = Advanced
 dummymode = jump
+dummypos = right-corner
+demoscript = 4:D, 3:D+F, 2:F, 2:F+z, 76:z, 3:_, 2:F, 1:_, 4:D, 3:D+F, 3:F, 1:F+z, 3:z, 3:D+z, 1:D+F+z, 1:D+F, 5:F, 2:_, 2:D, 1:D+z, 3:D+F+z, 3:F+z, 1:F, 1:_, 2:D, 1:D+F, 1:D+F+z, 1:D+F+z+w, 2:F+z+w, 2:F+z, 2:_, 1:D, 2:D+F, 4:F+z, 3:z, 1:_
 
 step.1.text = Charged Hard Gohadoken
 step.1.glyphs = _QCF^HP
@@ -228,6 +249,7 @@ step.3.stateno = 3000
 [TrialDef, EX Specials Corner Combo]
 chapter = Advanced
 dummypos = right-corner
+demoscript = 10:U+F, 1:F, 24:_, 10:z, 15:_, 9:y, 16:_, 6:y, 2:F+y, 1:D+F+y, 4:D, 1:D+F, 2:D+F+c+y+z, 1:F+c+y+z, 2:c+y+z, 2:y+z, 61:_, 4:D, 3:D+F, 1:F, 2:F+y+z, 5:y+z, 1:z, 45:_, 4:D, 3:D+B, 2:B, 5:B+b+c, 1:b+c, 1:_
 
 step.1.text = Jumping Hard Punch
 step.1.glyphs = _AIR^HP
@@ -259,6 +281,7 @@ step.6.stateno = 1240
 [TrialDef, Charged Gohadoken Combo]
 chapter = Advanced
 dummypos = right-corner
+demoscript = 3:F, 6:_, 7:F, 6:_, 8:D, 1:D+F, 2:F, 2:F+x, 72:x, 6:_, 5:D, 5:D+z, 2:F+z, 3:F, 1:D+F, 2:D, 1:D+F, 1:D+F+y+z, 3:F+c+y+z, 2:y+z, 63:_, 4:D, 3:D+F, 2:F, 2:F+y+z, 6:y+z, 1:z, 32:_, 6:D, 2:D+F, 6:F, 2:_, 1:D, 2:D+B, 3:D+F, 3:F+y+z, 4:y+z, 2:b+y+z, 1:z, 1:_
 
 step.1.text = Charged Light Gohadoken
 step.1.glyphs = _QCF^LP
@@ -287,6 +310,7 @@ step.5.stateno = 3050
 [TrialDef, Shin Shoryuken Corner Combo]
 chapter = Advanced
 dummypos = right-corner
+demoscript = 10:U+F, 25:_, 7:c, 19:_, 7:x, 4:_, 6:x, 6:_, 5:a, 2:F+a, 1:D+F+a, 4:D, 3:D+F, 5:F+x, 1:x, 1:_, 1:D+B, 1:D, 3:D+F, 3:F, 1:D+F+b, 1:D+b, 3:D, 2:D+F, 1:D+F+b+c, 4:F+b+c, 1:D+F, 3:D, 2:D+F+b+c, 4:F+b+c, 1:F, 2:_, 6:b+c, 1:_
 
 step.1.text = Jumping Hard Kick
 step.1.glyphs = _AIR^HK
@@ -316,6 +340,7 @@ step.6.hitcount = 1, 3
 
 [TrialDef, Custom Combo]
 chapter = Advanced
+demoscript = 9:c+z, 23:_, 3:F, 5:D, 2:D+F, 1:F, 2:F+z, 5:z, 6:_, 3:F, 1:D+F, 3:D, 2:D+F, 1:D+F+z, 1:F+z, 5:z, 10:_, 3:F, 4:D, 3:D+F, 1:F, 3:F+z, 4:z, 9:_, 2:F, 1:D+F, 3:D, 2:D+F, 3:F+z, 4:z, 13:_, 6:D, 3:D+B, 2:B, 6:c, 1:_
 
 step.1.text = Custom Combo Activation
 step.1.glyphs = ^HP_+^HK
@@ -346,6 +371,7 @@ step.6.stateno = 1210
 [TrialDef, Gohadoken Corner Combo]
 chapter = Expert
 dummypos = right-corner
+demoscript = 7:F, 11:U+F, 1:F, 23:_, 8:c, 13:_, 3:D, 3:D+b, 2:D+F+b, 5:F, 2:F+x, 4:x, 31:_, 3:D, 4:D+z, 2:z, 1:F+z, 2:F, 2:D+F, 2:D, 2:D+F, 1:F, 6:x+z, 2:z, 58:_, 6:D, 1:D+F, 3:F, 3:F+x+z, 4:x+z, 39:_, 6:D, 2:D+B, 2:B, 4:B+c, 1:D+c, 5:D, 1:D+c, 2:D+B+c, 2:B+c, 2:B, 2:D, 2:D+b+c, 2:D+B+b+c, 3:B, 1:D+B, 1:D+B+b+c, 3:D+b+c, 1:D+B+b+c, 2:D+B+c, 3:B+b+c, 1:D+B+b+c, 2:D+b+c, 3:D, 2:D+B+b+c, 1:B+b+c, 3:B+b+c+z, 1:B+z, 2:B, 6:b+c, 1:_
 
 step.1.text = Jumping Hard Kick
 step.1.glyphs = _AIR^HK
