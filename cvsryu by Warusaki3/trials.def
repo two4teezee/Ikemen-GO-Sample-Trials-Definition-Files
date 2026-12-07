@@ -7,24 +7,24 @@
 
 [TrialDef, Hadoken]
 chapter = Beginner
+demoscript = 7:D, 2:D+F, 3:F, 4:F+x, 4:x, 1:_
 
 step.1.text = Hadoken
 step.1.glyphs = _QCF^P
-; step.1.stateno = 7000
-; step.1.isproj = true
 step.1.projid = 1005
 
 [TrialDef, Shakunetsu Hadoken]
 chapter = Beginner
+demoscript = 6:B, 1:D+B, 3:D, 3:D+F, 2:F, 3:F+x, 5:x, 1:_
 
 step.1.text = Shakunetsu Hadoken
 step.1.glyphs = _HCF^P
-; step.1.stateno = 7100   ; helper state - projid identifies this projectile
 step.1.isproj = true
 step.1.projid = 1305|1306
 
 [TrialDef, Tatsumaki Senpuu Kyaku]
 chapter = Beginner
+demoscript = 4:D, 1:D+B, 5:B, 2:B+c, 4:c, 1:_
 
 step.1.text = Tatsumaki Senpuu Kyaku
 step.1.glyphs = _QCB^K
@@ -32,6 +32,7 @@ step.1.stateno = 1200
 
 [TrialDef, Shoryuken]
 chapter = Beginner
+demoscript = 5:F, 4:_, 7:F, 14:_, 4:F, 1:D+F, 5:D, 1:D+F, 2:F, 2:_, 3:z, 1:_
 
 step.1.text = Shoryuken
 step.1.glyphs = _DSF^P
@@ -40,6 +41,7 @@ step.1.stateno = 1100
 [TrialDef, Ashura Senku]
 chapter = Intermediate
 showforvarvalpairs = 12, 10
+demoscript = 3:F, 1:D+F, 5:D, 2:D+F, 1:F, 3:_, 7:y+z, 1:z, 1:_
 
 step.1.text = Ashura Senku
 step.1.glyphs = _DSF^P^P
@@ -49,16 +51,17 @@ step.1.hitcount = 0
 [TrialDef, Shinkuu Hadoken]
 chapter = Intermediate
 showforvarvalpairs = 12, 0
+demoscript = 7:D, 2:D+F, 3:F, 2:_, 6:D, 3:D+F, 2:F, 2:F+x, 9:x, 1:_
 
 step.1.text = Shinkuu Hadoken
 step.1.glyphs = _QCF_QCF^P
-; step.1.stateno = 7300   ; helper state - projid identifies this projectile
 step.1.isproj = true
 step.1.projid = 3005|3006
 
 [TrialDef, Shinkuu Tatsumaki Senpuu Kyaku]
 chapter = Intermediate
 showforvarvalpairs = 12, 0
+demoscript = 5:F, 4:_, 9:F, 13:_, 6:D, 2:D+B, 5:B, 1:D+B, 5:D, 2:D+B, 4:B, 3:B+c, 5:c, 1:_
 
 step.1.text = Shinkuu Tatsumaki Senpuu Kyaku
 step.1.glyphs = _QCB_QCB^K
@@ -67,16 +70,17 @@ step.1.stateno = 3200
 [TrialDef, Shinkuu Hadoken]
 chapter = Intermediate
 showforvarvalpairs = 12, 10
+demoscript = 3:F, 1:D+F, 4:D, 2:D+B, 3:B, 1:_, 1:F, 6:D+F, 3:D, 5:B, 2:B+x, 5:x, 1:_
 
 step.1.text = Shinkuu Hadoken
 step.1.glyphs = _HCB_HCB^P
-; step.1.stateno = 7300   ; helper state - projid identifies this projectile
 step.1.isproj = true
 step.1.projid = 3005|3006
 
 [TrialDef, Metsu Goshoryu]
 chapter = Intermediate
 showforvarvalpairs = 12, 10
+demoscript = 18:F, 6:D, 2:D+F, 3:F, 1:_, 4:D, 2:D+F, 5:F, 2:F+z, 6:z, 1:_
 
 step.1.text = Metsu Goshoryu
 step.1.glyphs = _QCF_QCF^P
@@ -85,37 +89,39 @@ step.1.stateno = 3100
 [TrialDef, Denjin Hadoken]
 chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 0|2|4|6
+demoscript = 4:F, 2:D+F, 3:D, 2:D+B, 3:B, 1:D, 2:D+F, 1:F, 3:D+F, 2:D, 5:D+B, 1:B, 2:B+c, 3:c, 1:_
 
 step.1.text = Denjin Hadoken
 step.1.glyphs = _HCB_HCB^K
-; step.1.stateno = 7400   ; helper state - projid identifies this projectile
+step.1.isproj = true
+step.1.projid = 3405
+
+[TrialDef, Denjin Hadoken]
+chapter = Intermediate
+showforvarvalpairs = 12, 10, 20, 3|5
+playerlife = 100
+demoscript = 4:F, 2:D+F, 3:D, 2:D+B, 3:B, 1:D, 2:D+F, 1:F, 3:D+F, 2:D, 5:D+B, 1:B, 2:B+c, 3:c, 1:_
+
+step.1.text = Denjin Hadoken
+step.1.glyphs = _HCB_HCB^K
 step.1.isproj = true
 step.1.projid = 3405
 
 [TrialDef, Shun Goku Satsu]
 chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 0|2|4|6
+demoscript = 7:x, 5:_, 2:x, 2:F+x, 2:F+a+x, 5:F+a, 1:F+a+z, 8:z, 1:_
 
 step.1.text = Shun Goku Satsu
 step.1.glyphs = ^LP^LP_F^LK^HP
 step.1.stateno = 3301
 step.1.isthrow = true
 
-[TrialDef, Denjin Hadoken]
-chapter = Intermediate
-showforvarvalpairs = 12, 10, 20, 3|5
-playerlife = 100
-
-step.1.text = Denjin Hadoken
-step.1.glyphs = _HCB_HCB^K
-; step.1.stateno = 7400   ; helper state - projid identifies this projectile
-step.1.isproj = true
-step.1.projid = 3405
-
 [TrialDef, Shun Goku Satsu]
 chapter = Intermediate
 showforvarvalpairs = 12, 10, 20, 3|5
 playerlife = 100
+demoscript = 7:x, 5:_, 2:x, 2:F+x, 2:F+a+x, 5:F+a, 1:F+a+z, 8:z, 1:_
 
 step.1.text = Shun Goku Satsu
 step.1.glyphs = ^LP^LP_F^LK^HP
@@ -125,6 +131,7 @@ step.1.isthrow = true
 [TrialDef, Close Shin Shoryuken]
 chapter = Intermediate
 showforvarvalpairs = 12, 0, 20, 0|2|4|6
+demoscript = 5:F, 4:_, 7:F, 8:_, 6:D, 2:D+F, 3:F, 4:_, 3:D, 2:D+F, 3:F, 2:F+c, 6:c, 1:_
 
 step.1.text = Shin Shoryuken (Close)
 step.1.glyphs = _QCF_QCF^K
@@ -135,6 +142,7 @@ step.1.hitcount = 1, 3
 chapter = Intermediate
 showforvarvalpairs = 12, 0, 20, 3|5
 playerlife = 100
+demoscript = 5:F, 4:_, 7:F, 8:_, 6:D, 2:D+F, 3:F, 4:_, 3:D, 2:D+F, 3:F, 2:F+c, 6:c, 1:_
 
 step.1.text = Shin Shoryuken (Close)
 step.1.glyphs = _QCF_QCF^K
@@ -144,6 +152,7 @@ step.1.hitcount = 1, 3
 [TrialDef, Evil Ryu Target Combo]
 chapter = Intermediate
 showforvarvalpairs = 12, 10
+demoscript = 31:F, 6:_, 6:y, 1:y+z, 11:z, 1:_
 
 step.1.text = Evil Ryu Target Combo
 step.1.glyphs = ^MP_-^HP
@@ -151,6 +160,7 @@ step.1.stateno = 211, 330
 
 [TrialDef, Crouching Links Into Hadoken]
 chapter = Advanced
+demoscript = 37:F, 1:D+F, 7:D, 7:D+a, 6:D, 7:D+x, 13:D, 3:D+b, 3:D+F+b, 1:F, 5:F+z, 5:z, 1:_
 
 step.1.text = Crouching Light Kick
 step.1.glyphs = _D^LK
@@ -166,12 +176,12 @@ step.3.stateno = 440
 
 step.4.text = Hadoken
 step.4.glyphs = _QCF^P
-; step.4.stateno = 7000   ; helper state - projid identifies this projectile
 step.4.isproj = true
 step.4.projid = 1005
 
 [TrialDef, Crouching Light to Heavy Punch Link] 
 chapter = Advanced
+demoscript = 37:F, 1:D+F, 1:D, 9:D+x, 11:D, 3:D+z, 2:D+F+z, 2:F+z, 3:F, 7:z, 1:_
 
 step.1.text = Crouching Light Punch
 step.1.glyphs = _D^LP
@@ -183,7 +193,6 @@ step.2.stateno = 420
 
 step.3.text = Hadoken
 step.3.glyphs = _QCF^P
-; step.3.stateno = 7000   ; helper state - projid identifies this projectile
 step.3.isproj = true
 step.3.projid = 1005
 
@@ -206,6 +215,7 @@ step.3.animno = 1120
 [TrialDef, 3x Crouching LK Confirm]
 chapter = Advanced
 showforvarvalpairs = 12, 0
+demoscript = 40:F, 1:D+F, 8:D, 8:D+a, 5:D, 6:D+a, 3:D, 7:D+a, 4:D, 2:D+B, 3:B, 2:B+c, 4:c, 1:_
 
 step.1.text = Crouching Low Kick
 step.1.glyphs = _D^LK
@@ -226,6 +236,7 @@ step.4.stateno = 1200
 [TrialDef, 2x Crouching LK Confirm Tatsu Juggle]
 chapter = Advanced
 showforvarvalpairs = 12, 10
+demoscript = 37:F, 11:_, 10:D, 6:D+B+a, 1:D+a, 8:D, 1:D+B+a, 7:B+a, 1:a, 39:_, 3:F, 1:D+F, 3:D, 2:D+F, 3:F, 2:F+z, 1:z, 1:_
 
 step.1.text = Crouching Low Kick
 step.1.glyphs = _D^LK
@@ -247,6 +258,7 @@ step.4.stateno = 1100
 [TrialDef, Air Tatsu Combo]
 chapter = Advanced
 showforvarvalpairs = 12, 10
+demoscript = 9:U+F, 1:U, 3:_, 5:D, 4:D+B, 3:B, 2:B+c, 6:c, 19:_, 8:D, 2:D+B, 2:B, 6:B+a, 1:B, 37:_, 4:F, 1:D+F, 3:D, 2:D+F, 2:F, 1:F+z, 1:_
 
 step.1.text = Air Tatsumaki Senpuu Kyaku
 step.1.glyphs = _AIR_QCB^K
@@ -264,6 +276,7 @@ step.3.stateno = 1100
 [TrialDef, Crouching Links Into Shinkuu Hadoken] 
 chapter = Advanced
 showforvarvalpairs = 12, 0
+demoscript = 37:F, 5:_, 22:D, 7:D+a, 6:D, 8:D+x, 1:D, 1:D+F, 1:D+F+a, 5:F+a, 1:D+F, 3:D, 4:D+F, 4:F, 1:D+B, 1:D+B+z, 1:D+F+z, 2:F+z, 36:z, 1:_
 
 step.1.text = Crouching Light Kick
 step.1.glyphs = _D^LK
@@ -279,7 +292,6 @@ step.3.stateno = 430
 
 step.4.text = Shinkuu Hadoken
 step.4.glyphs = _QCF_QCF^P
-; step.4.stateno = 7300   ; helper state - projid identifies this projectile
 step.4.isproj = true
 step.4.projid = 3005|3006
 
@@ -328,7 +340,6 @@ step.1.stateno = 440
 
 step.2.text = Level 2 Shinkuu Hadoken
 step.2.glyphs = _QCF_QCF^MP
-; step.2.stateno = 7300   ; helper state - projid identifies this projectile
 step.2.isproj = true
 step.2.projid = 3005|3006
 
@@ -682,7 +693,6 @@ step.2.stateno = 250
 
 step.3.text = Shinkuu Hadoken
 step.3.glyphs = _QCF_QCF^P
-; step.3.stateno = 7300   ; helper state - projid identifies this projectile
 step.3.isproj = true
 step.3.projid = 3005|3006
 
@@ -754,10 +764,12 @@ step.4.glyphs = _DSF^HP
 step.4.stateno = 1100
 step.4.animno = 1120
 
-
 [TrialDef, EX-Groove Medley] 
 chapter = Expert
 showforvarvalpairs = 12, 0, 20, 6
+playerpos = close
+dummypos = right-corner
+demoscript = 8:a+x, 7:_, 5:a, 2:B+a, 2:D+a, 2:D, 3:D+F, 4:F, 3:F+y, 1:y, 3:D+y, 2:D+F, 4:F, 2:F+y, 3:y, 3:D+y, 1:D, 1:D+F, 4:F, 3:F+y, 4:y, 35:_, 7:D, 2:D+B, 3:B, 5:B+a, 2:B, 15:_, 6:D, 2:D+B, 7:B, 4:D, 3:D+B, 3:B, 4:B+a, 1:_
 
 step.1.text = Dodge
 step.1.glyphs = ^LP_+^LK
@@ -771,13 +783,11 @@ step.2.stateno = 241
 
 step.3.text = Hadoken
 step.3.glyphs = _QCF^P
-; step.3.stateno = 7000   ; helper state - projid identifies this projectile
 step.3.isproj = true
 step.3.projid = 1005
 
 step.4.text = Level 2 Shinkuu Hadoken
 step.4.glyphs = _QCF_QCF^MP
-; step.4.stateno = 7300   ; helper state - projid identifies this projectile
 step.4.isproj = true
 step.4.projid = 3005|3006
 
